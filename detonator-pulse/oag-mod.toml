@@ -1,0 +1,20 @@
+# Pulse Detonator: Wipeout HD's Detonator mode on Wipeout Pulse, which ships none.
+# Data only: the layouts, the scoring, the weapon table, the HUD layouts and two own craft
+# hulls, as fallback entries for Wipeout Pulse (`fallback/wipeout-pulse/`). The engine offers
+# Detonator on a title only where the data it names resolves, so with this mod off Pulse has
+# no Detonator. Every file here is this project's own; nothing is extracted from a disc.
+
+toml-schema = { location = "https://oag.topaxi.com/mods/schemas/v1/mod.tosd", version = "1.0.0" }
+
+[mod]
+id = "oag.detonator-pulse"
+name = "Pulse Detonator"
+version = "1.0.0"
+authors = ["The OpenAntiGrav contributors"]
+license = "MIT OR Apache-2.0"
+description = "Detonator on Wipeout Pulse: clear the mines and bombs off a Zone circuit with a pulse cannon and an EMP, on a Detonator craft of its own, PSP and PS2."
+repository = "https://github.com/OpenAntiGrav/official-mods"
+titles = ["wipeout-pulse"]
+# Detonator is single player: a LAN or online race never mounts these entries, so the mod
+# leaves the network fingerprint alone and players with it on and off can race each other.
+network-races = false

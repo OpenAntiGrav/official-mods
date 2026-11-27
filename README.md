@@ -11,6 +11,7 @@ on the game's default mod search path.
 | [`remix/`](remix/) (`oag.remix`) | RACE REMIX: a REMIX row under RACEBOX (and a tile on Wipeout 2048's grid) opening a page that races one title's track with another title's craft, from every disc this machine has. Its picks are saved under `[mod_settings."oag.remix"]`. Turned off, the row, the page and the tile are gone and nothing else changes. |
 | [`hd-medals/`](hd-medals/) (`oag.hd-medals`) | HD Medals: Wipeout Pulse's Cell Selection draws each earned medal as Wipeout HD's own medal icon, in the difficulty block it was earned on. Needs a Wipeout HD disc image; without one the swatches stay. Off until turned on. |
 | [`slipstream/`](slipstream/) (`oag.slipstream`) | Slipstream: a pickup from the weapon pads that carries the craft through a portal about two seconds further along the circuit (about a second untouchable, a little slower on exit). Needs room for the portal ahead; one portal at a time. Pulse, HD, Omega and 2048 (no Pure art). Off until turned on. |
+| [`detonator-pulse/`](detonator-pulse/) (`oag.detonator-pulse`) | Pulse Detonator: Wipeout HD Fury's Detonator mode on Wipeout Pulse (PSP and PS2), with its own mine layouts, scoring, weapon table, HUD and a Detonator craft. Data only, as Pulse fallback entries (`fallback/wipeout-pulse/`); turned off, Pulse's MODE row has no DETONATOR. |
 
 The format is documented in the engine repository: `docs/tools/mods.md`.
 
@@ -18,7 +19,8 @@ The format is documented in the engine repository: `docs/tools/mods.md`.
 
 - **No game content.** Nothing extracted from a disc. The one exception is a mod's own README screenshots (frames of the game running, never assets), as in `remix/`.
 - One folder per mod, each with its own `oag-mod.toml`.
-- A mod here names only engine vocabulary (rows, pages, queries, `launch_race`); the
+- A mod here names only engine vocabulary (rows, pages, queries, `launch_race`, fallback
+  entries by their asset path); the
   engine names no mod of this repository.
 
 ## Licence
