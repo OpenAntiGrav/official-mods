@@ -4,13 +4,13 @@ Tunes Wipeout Pulse's Eliminator. On by default; turn it off on the MODS page to
 
 **Why.** The original's Eliminator leech beam is a long-standing player complaint: on the disc's
 numbers it empties a full shield in under 3 seconds while the drained craft is on half thrust,
-and held for its 10 seconds it takes about 325 energy. With this mod it stays a threat (about 87
+and held for its 10 seconds it takes about 325 energy. With this mod it stays a threat (about 70
 energy for a full beam) without killing in one beam, the tether is slightly easier to break, and
 the Shield lasts as long as in Wipeout HD's Eliminator.
 
 | Eliminator value | Disc | With the mod |
 | --- | --- | --- |
-| LeachBeam `damage` (energy a tick) | 0.5 | 0.25 |
+| LeachBeam `damage` (energy a tick) | 0.5 | 0.2 |
 | LeachBeam `active_time` (seconds) | 10 | 5 |
 | LeachBeam `slowShipFactor` (the drained craft's thrust) | 0.5 | 0.6 |
 | Shield `time` (seconds) | 1 | 2.5 |

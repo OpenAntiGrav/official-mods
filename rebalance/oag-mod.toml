@@ -2,7 +2,7 @@
 #
 # The original's Eliminator leech beam is a long-standing player complaint: on the disc's numbers
 # it empties a full shield in under 3 seconds while the drained craft is on half thrust, and
-# held for its 10 seconds it takes about 325 energy. Here a full beam takes about 87: still a
+# held for its 10 seconds it takes about 325 energy. Here a full beam takes about 70: still a
 # threat, no longer a one-beam kill. The drained craft keeps 60 % of its thrust instead of 50 %,
 # so the tether is slightly easier to break, and an absorbed pickup shields for 2.5 seconds, as
 # in Wipeout HD's Eliminator, instead of 1.
@@ -22,7 +22,7 @@ repository = "https://github.com/OpenAntiGrav/official-mods"
 titles = ["wipeout-pulse"]
 
 [weapon-stats.elimination.leachbeam]
-damage = 0.25
+damage = 0.2
 active_time = 5.0
 slowShipFactor = 0.6
 
