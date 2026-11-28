@@ -32,7 +32,8 @@ count against the LAN fingerprint.
 
 A title only appears in the lists when its disc image is on the game's search path
 (`data/images/` in a checkout). With one disc, both title rows offer that one title and
-the page is an ordinary custom race.
+the page is an ordinary custom race. The web page reads one disc and so does not offer RACE
+REMIX (`needs-title-count = 2`).
 
 ## Examples
 
