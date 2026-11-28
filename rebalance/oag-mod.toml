@@ -1,0 +1,31 @@
+# Rebalance: Wipeout Pulse's Eliminator with a leech beam that threatens without killing.
+#
+# The original's Eliminator leech beam is a long-standing player complaint: on the disc's numbers
+# it empties a full shield in about 2.5 seconds while the drained craft is on half thrust, and
+# held for its 10 seconds it takes about 325 energy. Here a full beam takes about 87: still a
+# threat, no longer a one-beam kill. The drained craft keeps 60 % of its thrust instead of 50 %,
+# so the tether is slightly easier to break, and an absorbed pickup shields for 2.5 seconds, as
+# in Wipeout HD's Eliminator, instead of 1.
+#
+# Only these four values change; every other value is the one your disc authors.
+
+toml-schema = { location = "https://oag.topaxi.com/mods/schemas/v1/mod.tosd", version = "1.0.0" }
+
+[mod]
+id = "oag.rebalance"
+name = "Rebalance"
+version = "1.0.0"
+authors = ["The OpenAntiGrav contributors"]
+license = "MIT OR Apache-2.0"
+description = "Pulse Eliminator: a weaker, shorter leech beam that is easier to break, and a longer Shield. Campaign events too."
+repository = "https://github.com/OpenAntiGrav/official-mods"
+titles = ["wipeout-pulse"]
+default-enabled = false
+
+[weapon-stats.elimination.leachbeam]
+damage = 0.25
+active_time = 5.0
+slowShipFactor = 0.6
+
+[weapon-stats.elimination.shield]
+time = 2.5
