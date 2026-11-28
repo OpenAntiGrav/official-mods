@@ -1,7 +1,7 @@
 # Rebalance: Wipeout Pulse's Eliminator with a leech beam that threatens without killing.
 #
 # The original's Eliminator leech beam is a long-standing player complaint: on the disc's numbers
-# it empties a full shield in about 2.5 seconds while the drained craft is on half thrust, and
+# it empties a full shield in under 3 seconds while the drained craft is on half thrust, and
 # held for its 10 seconds it takes about 325 energy. Here a full beam takes about 87: still a
 # threat, no longer a one-beam kill. The drained craft keeps 60 % of its thrust instead of 50 %,
 # so the tether is slightly easier to break, and an absorbed pickup shields for 2.5 seconds, as

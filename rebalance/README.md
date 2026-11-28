@@ -3,7 +3,7 @@
 Tunes Wipeout Pulse's Eliminator. Off until you turn it on on the MODS page.
 
 **Why.** The original's Eliminator leech beam is a long-standing player complaint: on the disc's
-numbers it empties a full shield in about 2.5 seconds while the drained craft is on half thrust,
+numbers it empties a full shield in under 3 seconds while the drained craft is on half thrust,
 and held for its 10 seconds it takes about 325 energy. With this mod it stays a threat (about 87
 energy for a full beam) without killing in one beam, the tether is slightly easier to break, and
 the Shield lasts as long as in Wipeout HD's Eliminator.
