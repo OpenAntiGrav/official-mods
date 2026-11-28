@@ -1,6 +1,6 @@
 # Rebalance (`oag.rebalance`)
 
-Tunes Wipeout Pulse's Eliminator. Off until you turn it on on the MODS page.
+Tunes Wipeout Pulse's Eliminator. On by default; turn it off on the MODS page to race the disc's own numbers.
 
 **Why.** The original's Eliminator leech beam is a long-standing player complaint: on the disc's
 numbers it empties a full shield in under 3 seconds while the drained craft is on half thrust,

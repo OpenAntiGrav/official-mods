@@ -12,7 +12,7 @@ on the game's default mod search path.
 | [`hd-medals/`](hd-medals/) (`oag.hd-medals`) | HD Medals: Wipeout Pulse's Cell Selection draws each earned medal as Wipeout HD's own medal icon, in the difficulty block it was earned on. Needs a Wipeout HD disc image; without one the swatches stay. Off until turned on. |
 | [`slipstream/`](slipstream/) (`oag.slipstream`) | Slipstream: a pickup from the weapon pads that carries the craft through a portal about two seconds further along the circuit (about a second untouchable, a little slower on exit). Needs room for the portal ahead; one portal at a time. Pulse, HD, Omega and 2048 (no Pure art). Off until turned on. |
 | [`detonator-pulse/`](detonator-pulse/) (`oag.detonator-pulse`) | Pulse Detonator: Wipeout HD Fury's Detonator mode on Wipeout Pulse (PSP and PS2), with its own mine layouts, scoring, weapon table, HUD and a Detonator craft. Data only, as Pulse fallback entries (`fallback/wipeout-pulse/`); turned off, Pulse's MODE row has no DETONATOR. |
-| [`rebalance/`](rebalance/) (`oag.rebalance`) | Rebalance: Wipeout Pulse's Eliminator, campaign events included, with a weaker, shorter leech beam that is easier to break (a full beam takes about 87 energy, not 325) and a 2.5 s Shield. Four values of the disc's weapon table, set by name. Off until turned on. |
+| [`rebalance/`](rebalance/) (`oag.rebalance`) | Rebalance: Wipeout Pulse's Eliminator, campaign events included, with a weaker, shorter leech beam that is easier to break (a full beam takes about 87 energy, not 325) and a 2.5 s Shield. Four values of the disc's weapon table, set by name. On by default. |
 
 The format is documented in the engine repository: `docs/tools/mods.md`.
 

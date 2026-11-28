@@ -20,7 +20,6 @@ license = "MIT OR Apache-2.0"
 description = "Pulse Eliminator: a weaker, shorter leech beam that is easier to break, and a longer Shield. Campaign events too."
 repository = "https://github.com/OpenAntiGrav/official-mods"
 titles = ["wipeout-pulse"]
-default-enabled = false
 
 [weapon-stats.elimination.leachbeam]
 damage = 0.25
