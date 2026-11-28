@@ -17,8 +17,9 @@ the Shield lasts as long as in Wipeout HD's Eliminator.
 
 Every other value is the one your disc authors, and the ordinary race modes are untouched. It
 applies to every Pulse Eliminator race, **campaign events included**, on a PSP and a PS2 disc;
-the campaign's medal targets are unchanged. It changes a race's rules, so LAN and online players
-must agree on it.
+the campaign's medal targets are unchanged. It changes a race's rules: a LAN or player-hosted
+race mounts the host's mods, so a joiner needs it installed (on or off; its own switch is left as
+it was).
 
 The whole mod is `oag-mod.toml`: a `[weapon-stats]` table (`docs/tools/mods.md` in the engine
 repository, "Weapon tuning"). It ships no game content.
