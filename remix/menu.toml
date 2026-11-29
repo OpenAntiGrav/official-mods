@@ -38,6 +38,9 @@ string_id = "OAG_RACE_SPEED_CLASS"
 setting = "mod.oag.remix.class"
 values_from = { query = "speed_classes_union" }
 default = "venom"
+pinned = [
+    { setting = "mod.oag.remix.mode", values = ["zone", "detonator"], label = "ZONE", string_id = "OAG_RACE_CLASS_ZONE", disc_string_id = "Zone" },
+]
 
 # A class no driver covers races without opponents; the row shows that while it is picked.
 [[page.entry]]
