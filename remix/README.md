@@ -27,7 +27,8 @@ count against the LAN fingerprint.
 3. Choose **TRACK TITLE**, then **TRACK**. The track list is that title's circuits.
    `CUSTOM` appears when the game finds a custom track file on your machine.
 4. Choose **CRAFT TITLE**, then **TEAM** and **VARIANT**. The team list only shows teams
-   that have a craft in the speed class you picked.
+   that have a craft in the speed class you picked (in Zone and Detonator, which
+   race Venom, the teams with a Venom craft).
 5. Choose **START**.
 
 A title only appears in the lists when its disc image is on the game's search path

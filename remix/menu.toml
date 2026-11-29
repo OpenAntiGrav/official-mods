@@ -57,7 +57,8 @@ pinned = [
 
 # A title, then that title's list, on both halves. TRACK lists the circuits of TRACK TITLE
 # (or the custom tracks under CUSTOM, checked against CRAFT TITLE); TEAM is CRAFT TITLE's
-# roster narrowed to the teams that author SPEED CLASS; VARIANT is the variants of TEAM.
+# roster narrowed to the teams that author the class the race runs (SPEED CLASS, or Venom
+# in Zone and Detonator); VARIANT is the variants of TEAM.
 [[page.entry]]
 kind = "choice"
 label = "TRACK TITLE"
