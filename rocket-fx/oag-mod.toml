@@ -1,4 +1,4 @@
-# Own Rockets: an original rocket effect for Wipeout Pulse and Wipeout Pure, played in place
+# Smoke Trail Rockets: an original rocket effect for Wipeout Pulse and Wipeout Pure, played in place
 # of the rocket flare and blasts their discs author. Data only: three effect files and four
 # puff sprites, none of it read or copied from a disc.
 #
@@ -10,8 +10,8 @@
 toml-schema = { location = "https://oag.topaxi.com/mods/schemas/v1/mod.tosd", version = "1.0.0" }
 
 [mod]
-id = "oag.own-rockets"
-name = "Own Rockets"
+id = "oag.rocket-fx"
+name = "Smoke Trail Rockets"
 version = "1.0.0"
 authors = ["The OpenAntiGrav contributors"]
 license = "MIT OR Apache-2.0"

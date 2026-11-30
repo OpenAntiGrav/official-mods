@@ -1,4 +1,4 @@
-# Own Rockets (`oag.own-rockets`)
+# Smoke Trail Rockets (`oag.rocket-fx`)
 
 A rocket effect of its own for Wipeout Pulse (PSP and PS2) and Wipeout Pure, in place of the
 flare and blasts their discs author: a rocket with a lit tail, a pale smoke trail that

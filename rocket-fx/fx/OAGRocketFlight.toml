@@ -1,4 +1,4 @@
-# The Own Rockets mod's rocket in flight, on `rocket-flare` in place of the disc's. It rides
+# The Smoke Trail Rockets mod's rocket in flight, on `rocket-flare` in place of the disc's. It rides
 # the rocket: the emitter's axis is the rocket's velocity, so a negative speed throws a
 # particle back along the flight line, and a particle stays in the world where it was put,
 # which strings the flame and the smoke out behind. Units: ticks (60 a second), world units

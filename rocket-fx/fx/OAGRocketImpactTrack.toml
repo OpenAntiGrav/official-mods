@@ -1,4 +1,4 @@
-# The Own Rockets mod's impact on a craft, on `craft-blast` in place of the disc's blast:
+# The Smoke Trail Rockets mod's impact on the track or a wall, on `track-blast` in place of the disc's blast:
 # a flash, a fireball, sparks and smoke that lingers. Units: ticks (60 a second), world units
 # per tick, degrees.
 
