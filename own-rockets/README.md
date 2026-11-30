@@ -3,7 +3,11 @@
 A rocket effect of its own for Wipeout Pulse (PSP and PS2) and Wipeout Pure, in place of the
 flare and blasts their discs author: a rocket with a lit tail, a pale smoke trail that
 outlives it, a flash at the muzzle, and a fireball with sparks and smoke where it lands.
-Opponents' rockets draw it too. Only the picture changes.
+Opponents' rockets draw it too. It is cosmetic: only the picture changes.
+
+It carries no `fallback/` entries (the puff sprites are ordinary files in `fx/`), so it stays
+out of the LAN and online fingerprint and a replay never requires it: players with it on and
+off race each other, and each sees their own choice.
 
 Off until you turn it on on the MODS page; it applies from the next race.
 

@@ -1,6 +1,11 @@
 # Own Rockets: an original rocket effect for Wipeout Pulse and Wipeout Pure, played in place
 # of the rocket flare and blasts their discs author. Data only: three effect files and four
 # puff sprites, none of it read or copied from a disc.
+#
+# Cosmetic: it changes the picture a player sees and nothing a race computes. So it carries no
+# `fallback/` entries, its puff sprites being ordinary files of the mod: a mod with fallback
+# entries is a race changer (it enters the LAN and online fingerprint, and a replay recorded
+# with it refuses to rebuild without it), and a look should be none of that.
 
 toml-schema = { location = "https://oag.topaxi.com/mods/schemas/v1/mod.tosd", version = "1.0.0" }
 
