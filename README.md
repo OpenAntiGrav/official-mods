@@ -12,6 +12,7 @@ on the game's default mod search path.
 | [`hd-medals/`](hd-medals/) (`oag.hd-medals`) | HD Medals: Wipeout Pulse's Cell Selection draws each earned medal as Wipeout HD's own medal icon, in the difficulty block it was earned on. Needs a Wipeout HD disc image; without one the swatches stay. Off until turned on. |
 | [`slipstream/`](slipstream/) (`oag.slipstream`) | Slipstream: a pickup from the weapon pads that carries the craft through a portal about two seconds further along the circuit (about a second untouchable, a little slower on exit). Needs room for the portal ahead; one portal at a time. Pulse, HD, Omega and 2048 (no Pure art). Off until turned on. |
 | [`detonator-pulse/`](detonator-pulse/) (`oag.detonator-pulse`) | Pulse Detonator: Wipeout HD Fury's Detonator mode on Wipeout Pulse (PSP and PS2), with its own mine layouts, scoring, weapon table, HUD and a Detonator craft. Data only, as Pulse fallback entries (`fallback/wipeout-pulse/`); turned off, Pulse's MODE row has no DETONATOR. |
+| [`own-rockets/`](own-rockets/) (`oag.own-rockets`) | Own Rockets: a rocket effect of our own for Wipeout Pulse (PSP and PS2) and Wipeout Pure, in place of the flare and blasts their discs author. Data only: three effect files taking over the disc's triggers through `[effects]` `as`, and four puff sprites. Changes only the picture. Off until turned on. |
 | [`rebalance/`](rebalance/) (`oag.rebalance`) | Rebalance: Wipeout Pulse's Eliminator, campaign events included, with a weaker, shorter leech beam that is easier to break (a full beam takes about 70 energy, not 325) and a 2.5 s Shield. Four values of the disc's weapon table, set by name. On by default. |
 
 The format is documented in the engine repository: `docs/tools/mods.md`.
@@ -20,8 +21,8 @@ The format is documented in the engine repository: `docs/tools/mods.md`.
 
 - **No game content.** Nothing extracted from a disc. The one exception is a mod's own README screenshots (frames of the game running, never assets), as in `remix/`.
 - One folder per mod, each with its own `oag-mod.toml`.
-- A mod here names only engine vocabulary (rows, pages, queries, `launch_race`, fallback
-  entries by their asset path); the
+- A mod here names only engine vocabulary (rows, pages, queries, `launch_race`, effect
+  triggers, fallback entries by their asset path); the
   engine names no mod of this repository.
 
 ## Licence

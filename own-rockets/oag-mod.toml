@@ -1,0 +1,22 @@
+# Own Rockets: an original rocket effect for Wipeout Pulse and Wipeout Pure, played in place
+# of the rocket flare and blasts their discs author. Data only: three effect files and four
+# puff sprites, none of it read or copied from a disc.
+
+toml-schema = { location = "https://oag.topaxi.com/mods/schemas/v1/mod.tosd", version = "1.0.0" }
+
+[mod]
+id = "oag.own-rockets"
+name = "Own Rockets"
+version = "1.0.0"
+authors = ["The OpenAntiGrav contributors"]
+license = "MIT OR Apache-2.0"
+description = "A rocket effect of our own for Pulse and Pure: a lit rocket with a pale smoke trail, a launch flash and a fireball where it lands, in place of the original's."
+repository = "https://github.com/OpenAntiGrav/official-mods"
+titles = ["wipeout-pulse", "wipeout-pure"]
+default-enabled = false
+
+# `as` names the disc trigger an effect takes over; the mod's `titles` and both pressings.
+[effects]
+rocket-flight = { file = "fx/OAGRocketFlight.toml", as = "rocket-flare" }
+rocket-hit-craft = { file = "fx/OAGRocketImpactCraft.toml", as = "craft-blast" }
+rocket-hit-track = { file = "fx/OAGRocketImpactTrack.toml", as = "track-blast" }

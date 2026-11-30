@@ -1,0 +1,18 @@
+# Own Rockets (`oag.own-rockets`)
+
+A rocket effect of its own for Wipeout Pulse (PSP and PS2) and Wipeout Pure, in place of the
+flare and blasts their discs author: a rocket with a lit tail, a pale smoke trail that
+outlives it, a flash at the muzzle, and a fireball with sparks and smoke where it lands.
+Opponents' rockets draw it too. Only the picture changes.
+
+Off until you turn it on on the MODS page; it applies from the next race.
+
+Wipeout HD's rocket is the reference for which elements exist; the look is Pulse's. Nothing
+is read or copied from any disc. The engine's page on it is
+`docs/rendering/own-rockets.md`.
+
+## Files
+
+- `fx/OAGRocketFlight.toml`, `fx/OAGRocketImpactTrack.toml`, `fx/OAGRocketImpactCraft.toml`:
+  the effects, on the `rocket-flare`, `track-blast` and `craft-blast` triggers.
+- `fx/OAGRocketPuff1..4.oagmask`: 64 x 64 puff sprites, drawn by `src/gen_puffs.py`.
