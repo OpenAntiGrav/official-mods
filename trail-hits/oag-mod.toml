@@ -1,5 +1,5 @@
 # Trail Hit Sparks: a burst of our own for a craft flying in a rival's engine trail. Data only:
-# three effect files and one sprite, none of it read or copied from a disc.
+# one effect file and one sprite, none of it read or copied from a disc.
 #
 # Cosmetic: it changes the picture a player sees and nothing a race computes. So it carries no
 # `fallback/` entries (the sprite is an ordinary file of the mod), which keeps it out of the LAN
@@ -15,24 +15,18 @@ authors = ["The OpenAntiGrav contributors"]
 license = "MIT OR Apache-2.0"
 description = "Sparks off the hull of a craft flying in a rival's engine trail, an effect of our own."
 repository = "https://github.com/OpenAntiGrav/official-mods"
-titles = ["wipeout-pulse", "wipeout-pure", "wipeout-hd", "wipeout-2048", "wipeout-omega-collection"]
+titles = ["wipeout-pulse", "wipeout-pure", "wipeout-2048", "wipeout-omega-collection"]
 default-enabled = false
 
-# `as` names the trigger an effect takes over, and for which titles. The blue burst matches
-# the ribbons of HD, 2048 and Omega, the violet one Pulse's and Pure's. The red one is chosen
-# where a title's own rules pick it (a Fury-skinned rival).
+# `as` names the trigger an effect takes over, and for which titles. Wipeout HD is not listed:
+# it plays its own burst. 2048 and the Omega Collection have a second trigger for a
+# Fury-skinned rival, which takes the same effect.
 [effects]
 trail-hit = { file = "fx/OAGTrailHit.toml", as = [
-    { trigger = "trail-hitship", title = "wipeout-hd" },
-    { trigger = "trail-hitship", title = "wipeout-2048" },
-    { trigger = "trail-hitship", title = "wipeout-omega-collection" },
-] }
-trail-hit-violet = { file = "fx/OAGTrailHitViolet.toml", as = [
     { trigger = "trail-hitship", title = "wipeout-pulse" },
     { trigger = "trail-hitship", title = "wipeout-pure" },
-] }
-trail-hit-red = { file = "fx/OAGTrailHitRed.toml", as = [
-    { trigger = "trail-hitship-red", title = "wipeout-hd" },
+    { trigger = "trail-hitship", title = "wipeout-2048" },
+    { trigger = "trail-hitship", title = "wipeout-omega-collection" },
     { trigger = "trail-hitship-red", title = "wipeout-2048" },
     { trigger = "trail-hitship-red", title = "wipeout-omega-collection" },
 ] }
