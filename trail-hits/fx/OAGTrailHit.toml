@@ -1,6 +1,6 @@
 # The Trail Hit Sparks mod's burst: what a craft flying in a rival's engine trail throws off
 # its hull. Units: ticks (60 a second), world units per tick, degrees. The sprite is drawn by
-# src/gen_sparks.py.
+# src/gen_sparks.py. `tint = "trail"` draws `colour` in the hue of the ribbon that was hit.
 
 toml-schema = { location = "https://oag.topaxi.com/mods/schemas/v1/effect.tosd", version = "1.0.0" }
 
@@ -20,4 +20,5 @@ live-cap = 128
 size = [[0.0, 0.13], [0.18, 0.17], [1.0, 0.09]]
 alpha = [[0.0, 1.0], [0.55, 0.85], [1.0, 0.0]]
 colour = [[0.0, "#f0e0ff"], [0.15, "#a060ff"], [0.6, "#8038f0"], [1.0, "#5810b0"]]
+tint = "trail"
 texture = "fx/OAGTrailSpark.oagmask"
