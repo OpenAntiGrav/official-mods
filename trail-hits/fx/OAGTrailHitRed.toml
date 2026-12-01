@@ -1,0 +1,23 @@
+# The Trail Hit Sparks mod's burst in red: what a craft flying in a rival's engine trail
+# throws off its hull. Units: ticks (60 a second), world units per tick, degrees. Written by
+# src/gen_effects.py; the sprite is src/gen_sparks.py's.
+
+toml-schema = { location = "https://oag.topaxi.com/mods/schemas/v1/effect.tosd", version = "1.0.0" }
+
+# Sparks thrown every way off the hull. They keep half the craft's speed, so they
+# stream back from it, and each is drawn as a short streak from where it was to where it is.
+[[emitter]]
+name = "sparks"
+duration = 1
+per-emission = [24, 30]
+lifetime = [17, 7]
+speed = [0.22, 0.17]
+spread = 180
+drag = 0.9
+inherit-velocity = 0.5
+streak = 0.6
+live-cap = 128
+size = [[0.0, 0.13], [0.18, 0.17], [1.0, 0.09]]
+alpha = [[0.0, 1.0], [0.55, 0.85], [1.0, 0.0]]
+colour = [[0.0, "#ffffff"], [0.17, "#ffb0a0"], [0.6, "#ff6a54"], [1.0, "#c81c10"]]
+texture = "fx/OAGTrailSpark.oagmask"
