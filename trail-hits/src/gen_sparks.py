@@ -30,8 +30,8 @@ def smooth(edge0, edge1, x):
 
 def spark(x, y):
     r = math.hypot(x, y)
-    core = math.exp(-((r / 0.33) ** 2.6))
-    halo = 0.45 * math.exp(-((r / 0.66) ** 2))
+    core = math.exp(-((r / 0.27) ** 3.2))
+    halo = 0.3 * math.exp(-((r / 0.55) ** 2))
     return clamp(core + halo) * (1 - smooth(0.82, 0.98, r))
 
 
