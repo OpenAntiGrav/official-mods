@@ -5,7 +5,7 @@
 # module is not loaded at all. Rules are in guest/src/lib.rs;
 # ext/slipstream.wasm is `guest/build.sh`'s output, committed. Off until the player turns it on.
 
-toml-schema = { location = "https://oag.topaxi.com/mods/schemas/v1/mod.tosd", version = "1.0.0" }
+toml-schema = { location = "https://openantigrav.pages.dev/mods/schemas/v1/mod.tosd", version = "1.0.0" }
 
 [mod]
 id = "oag.slipstream"

@@ -4,7 +4,7 @@
 # Detonator on a title only where the data it names resolves, so with this mod off Pulse has
 # no Detonator. Every file here is this project's own; nothing is extracted from a disc.
 
-toml-schema = { location = "https://oag.topaxi.com/mods/schemas/v1/mod.tosd", version = "1.0.0" }
+toml-schema = { location = "https://openantigrav.pages.dev/mods/schemas/v1/mod.tosd", version = "1.0.0" }
 
 [mod]
 id = "oag.detonator-pulse"

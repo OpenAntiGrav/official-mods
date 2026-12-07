@@ -3,7 +3,7 @@
 # The guest reads the pick with `Observation::option(0)` (the index in `values`); a `view` row, so
 # only the call whose outputs are drawn sees it.
 
-toml-schema = { location = "https://oag.topaxi.com/mods/schemas/v1/mod-menu.tosd", version = "1.0.0" }
+toml-schema = { location = "https://openantigrav.pages.dev/mods/schemas/v1/mod-menu.tosd", version = "1.0.0" }
 
 settings = "slipstream"
 

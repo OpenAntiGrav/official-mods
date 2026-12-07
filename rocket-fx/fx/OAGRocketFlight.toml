@@ -4,7 +4,7 @@
 # which strings the flame and the smoke out behind. Units: ticks (60 a second), world units
 # per tick, degrees. A texture is a file of this mod (src/gen_puffs.py).
 
-toml-schema = { location = "https://oag.topaxi.com/mods/schemas/v1/effect.tosd", version = "1.0.0" }
+toml-schema = { location = "https://openantigrav.pages.dev/mods/schemas/v1/effect.tosd", version = "1.0.0" }
 
 # The launch flash: one bright bloom at the muzzle, once.
 [[emitter]]

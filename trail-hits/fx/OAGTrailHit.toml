@@ -2,7 +2,7 @@
 # its hull. Units: ticks (60 a second), world units per tick, degrees. The sprite is drawn by
 # src/gen_sparks.py. `tint = "trail"` draws `colour` in the hue of the ribbon that was hit.
 
-toml-schema = { location = "https://oag.topaxi.com/mods/schemas/v1/effect.tosd", version = "1.0.0" }
+toml-schema = { location = "https://openantigrav.pages.dev/mods/schemas/v1/effect.tosd", version = "1.0.0" }
 
 # Sparks thrown every way off the hull. They keep half the craft's speed, so they
 # stream back from it, and each is drawn as a short streak from where it was to where it is.
