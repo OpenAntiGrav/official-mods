@@ -12,6 +12,7 @@ authors = ["The OpenAntiGrav contributors"]
 license = "MIT OR Apache-2.0"
 description = "RACE REMIX: race any title's track with any title's craft, from every disc you own."
 repository = "https://github.com/OpenAntiGrav/official-mods"
+keywords = ["game-mode", "crossover", "menu"]
 # A remix is one title's track with another's craft, so a build that can only ever read one
 # disc (the web page) does not offer it. A desktop shows it with any number of discs.
 needs-title-count = 2

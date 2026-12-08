@@ -12,6 +12,7 @@ authors = ["The OpenAntiGrav contributors"]
 license = "MIT OR Apache-2.0"
 description = "Wipeout Pulse's campaign hexagons show Wipeout HD's medal icons, in the difficulty block each medal was earned on. Needs a Wipeout HD disc; without one the colour swatches stay."
 repository = "https://github.com/OpenAntiGrav/official-mods"
+keywords = ["ui", "crossover"]
 titles = ["wipeout-pulse"]
 needs-titles = ["wipeout-hd"]
 default-enabled = false

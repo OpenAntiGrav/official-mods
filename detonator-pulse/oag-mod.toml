@@ -14,6 +14,7 @@ authors = ["The OpenAntiGrav contributors"]
 license = "MIT OR Apache-2.0"
 description = "Detonator on Wipeout Pulse: clear the mines and bombs off a Zone circuit with a pulse cannon and an EMP, on a Detonator craft of its own, PSP and PS2."
 repository = "https://github.com/OpenAntiGrav/official-mods"
+keywords = ["game-mode", "weapon", "craft"]
 titles = ["wipeout-pulse"]
 # Detonator is single player: a LAN or online race never mounts these entries, so the mod
 # leaves the network fingerprint alone and players with it on and off can race each other.

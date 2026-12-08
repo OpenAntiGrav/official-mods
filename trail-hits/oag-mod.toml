@@ -15,6 +15,7 @@ authors = ["The OpenAntiGrav contributors"]
 license = "MIT OR Apache-2.0"
 description = "Sparks off the hull of a craft flying in a rival's engine trail, an effect of our own."
 repository = "https://github.com/OpenAntiGrav/official-mods"
+keywords = ["effect"]
 titles = ["wipeout-pulse", "wipeout-pure"]
 default-enabled = false
 

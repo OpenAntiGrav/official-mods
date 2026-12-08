@@ -19,6 +19,7 @@ authors = ["The OpenAntiGrav contributors"]
 license = "MIT OR Apache-2.0"
 description = "Pulse Eliminator: a weaker, shorter leech beam that is easier to break, and a longer Shield."
 repository = "https://github.com/OpenAntiGrav/official-mods"
+keywords = ["balance", "weapon"]
 titles = ["wipeout-pulse"]
 network-races = true
 

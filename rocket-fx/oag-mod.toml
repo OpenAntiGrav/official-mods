@@ -17,6 +17,7 @@ authors = ["The OpenAntiGrav contributors"]
 license = "MIT OR Apache-2.0"
 description = "A rocket effect of our own for Pulse and Pure: a lit rocket with a pale smoke trail, a launch flash and a fireball where it lands, in place of the original's."
 repository = "https://github.com/OpenAntiGrav/official-mods"
+keywords = ["effect", "weapon"]
 titles = ["wipeout-pulse", "wipeout-pure"]
 default-enabled = false
 
