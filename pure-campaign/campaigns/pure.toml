@@ -1,0 +1,1208 @@
+# PURE: Wipeout Pure's campaign on Pulse craft and Pure's circuits.
+# Needs a Wipeout Pure disc beside the Pulse one.
+# Three grids a class: Alpha league, Beta league, Classic with the Championship.
+
+toml-schema = { location = "https://openantigrav.pages.dev/mods/schemas/v1/campaign.tosd", version = "1.0.0" }
+
+[campaign]
+id = "pure"
+name = "PURE"
+platforms = ["psp"]
+description = "WIPEOUT PURE'S EVENTS ON ITS OWN CIRCUITS, WITH YOUR PULSE CRAFT"
+reveal = "locked"
+
+[[grid]]
+id = "venom-alpha"
+name = "Venom Alpha"
+
+[[grid.event]]
+slot = [1, 2]
+id = "venom-r-vineta-k"
+name = "Vineta K Race"
+mode = "race"
+track = "wipeout-pure:Vineta K"
+class = "venom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { open = true }
+
+[[grid.event]]
+slot = [1, 1]
+id = "venom-tt-vineta-k"
+name = "Vineta K Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Vineta K"
+class = "venom"
+medals = { gold = 101.85, silver = 104.76, bronze = 107.67 }
+
+[[grid.event]]
+slot = [2, 2]
+id = "venom-r-modesto-heights"
+name = "Modesto Heights Race"
+mode = "race"
+track = "wipeout-pure:Modesto Heights"
+class = "venom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+
+[[grid.event]]
+slot = [3, 1]
+id = "venom-tt-modesto-heights"
+name = "Modesto Heights Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Modesto Heights"
+class = "venom"
+medals = { gold = 109.61, silver = 112.52, bronze = 115.43 }
+
+[[grid.event]]
+slot = [4, 1]
+id = "venom-r-chenghou-project"
+name = "Chenghou Project Race"
+mode = "race"
+track = "wipeout-pure:Chenghou Project"
+class = "venom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+
+[[grid.event]]
+slot = [3, 2]
+id = "venom-tt-chenghou-project"
+name = "Chenghou Project Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Chenghou Project"
+class = "venom"
+medals = { gold = 130.95, silver = 133.86, bronze = 136.77 }
+
+[[grid.event]]
+slot = [4, 2]
+id = "venom-r-blue-ridge"
+name = "Blue Ridge Race"
+mode = "race"
+track = "wipeout-pure:Blue Ridge"
+class = "venom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+
+[[grid.event]]
+slot = [5, 2]
+id = "venom-tt-blue-ridge"
+name = "Blue Ridge Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Blue Ridge"
+class = "venom"
+medals = { gold = 127.07, silver = 129.98, bronze = 132.89 }
+
+[[grid.event]]
+slot = [2, 3]
+id = "zone-1"
+name = "Zone 1"
+mode = "zone"
+track = "wipeout-pure:Zone 1"
+medals = { gold = 26, silver = 21, bronze = 16 }
+
+[[grid.event]]
+slot = [5, 1]
+id = "venom-t-alpha"
+name = "Alpha Tournament"
+mode = "tournament"
+tracks = ["wipeout-pure:Vineta K", "wipeout-pure:Modesto Heights", "wipeout-pure:Chenghou Project", "wipeout-pure:Blue Ridge"]
+class = "venom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-r-vineta-k", medal = "any" }, { event = "venom-r-modesto-heights", medal = "any" }, { event = "venom-r-chenghou-project", medal = "any" }, { event = "venom-r-blue-ridge", medal = "any" }] }
+
+[[grid]]
+id = "venom-beta"
+name = "Venom Beta"
+
+[[grid.event]]
+slot = [1, 0]
+id = "venom-r-sinucit"
+name = "Sinucit Race"
+mode = "race"
+track = "wipeout-pure:Sinucit"
+class = "venom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-t-alpha", medal = "any" }] }
+
+[[grid.event]]
+slot = [2, 1]
+id = "venom-tt-sinucit"
+name = "Sinucit Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Sinucit"
+class = "venom"
+medals = { gold = 159.08, silver = 161.99, bronze = 164.90 }
+unlock = { requires = [{ event = "venom-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [2, 2]
+id = "venom-r-citta-nuova"
+name = "Citta Nuova Race"
+mode = "race"
+track = "wipeout-pure:Citta Nuova"
+class = "venom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [3, 1]
+id = "venom-tt-citta-nuova"
+name = "Citta Nuova Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Citta Nuova"
+class = "venom"
+medals = { gold = 144.53, silver = 147.44, bronze = 150.35 }
+unlock = { requires = [{ event = "venom-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [3, 2]
+id = "venom-r-sebenco-climb"
+name = "Sebenco Climb Race"
+mode = "race"
+track = "wipeout-pure:Sebenco Climb"
+class = "venom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 2]
+id = "venom-tt-sebenco-climb"
+name = "Sebenco Climb Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Sebenco Climb"
+class = "venom"
+medals = { gold = 118.34, silver = 121.25, bronze = 124.16 }
+unlock = { requires = [{ event = "venom-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 1]
+id = "venom-r-sol-2"
+name = "Sol 2 Race"
+mode = "race"
+track = "wipeout-pure:Sol 2"
+class = "venom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 3]
+id = "venom-tt-sol-2"
+name = "Sol 2 Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Sol 2"
+class = "venom"
+medals = { gold = 111.55, silver = 114.46, bronze = 117.37 }
+unlock = { requires = [{ event = "venom-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [5, 0]
+id = "venom-t-beta"
+name = "Beta Tournament"
+mode = "tournament"
+tracks = ["wipeout-pure:Sinucit", "wipeout-pure:Citta Nuova", "wipeout-pure:Sebenco Climb", "wipeout-pure:Sol 2"]
+class = "venom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-t-alpha", medal = "any" }, { event = "venom-r-sinucit", medal = "any" }, { event = "venom-r-citta-nuova", medal = "any" }, { event = "venom-r-sebenco-climb", medal = "any" }, { event = "venom-r-sol-2", medal = "any" }] }
+
+[[grid]]
+id = "venom-classic"
+name = "Venom Classic and Championship"
+
+[[grid.event]]
+slot = [1, 2]
+id = "venom-r-karbonis"
+name = "Karbonis Race"
+mode = "race"
+track = "wipeout-pure:Karbonis"
+class = "venom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { earned = { medal = "gold", count = 10 } }
+
+[[grid.event]]
+slot = [1, 1]
+id = "venom-tt-karbonis"
+name = "Karbonis Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Karbonis"
+class = "venom"
+medals = { gold = 90.21, silver = 93.12, bronze = 96.03 }
+unlock = { earned = { medal = "gold", count = 10 }, neighbours = true }
+
+[[grid.event]]
+slot = [2, 2]
+id = "venom-r-sagarmartha"
+name = "Sagarmartha Race"
+mode = "race"
+track = "wipeout-pure:Sagarmartha"
+class = "venom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { earned = { medal = "gold", count = 25 }, neighbours = true }
+
+[[grid.event]]
+slot = [2, 1]
+id = "venom-tt-sagarmartha"
+name = "Sagarmartha Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Sagarmartha"
+class = "venom"
+medals = { gold = 106.70, silver = 109.61, bronze = 112.52 }
+unlock = { earned = { medal = "gold", count = 25 }, neighbours = true }
+
+[[grid.event]]
+slot = [3, 2]
+id = "venom-r-manor-top"
+name = "Manor Top Race"
+mode = "race"
+track = "wipeout-pure:Manor Top"
+class = "venom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { earned = { medal = "gold", count = 40 }, neighbours = true }
+
+[[grid.event]]
+slot = [4, 2]
+id = "venom-tt-manor-top"
+name = "Manor Top Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Manor Top"
+class = "venom"
+medals = { gold = 113.49, silver = 116.40, bronze = 119.31 }
+unlock = { earned = { medal = "gold", count = 40 }, neighbours = true }
+
+[[grid.event]]
+slot = [4, 1]
+id = "venom-r-mandrashee"
+name = "Mandrashee Race"
+mode = "race"
+track = "wipeout-pure:Mandrashee"
+class = "venom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { earned = { medal = "gold", count = 60 }, neighbours = true }
+
+[[grid.event]]
+slot = [5, 2]
+id = "venom-tt-mandrashee"
+name = "Mandrashee Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Mandrashee"
+class = "venom"
+medals = { gold = 92.15, silver = 95.06, bronze = 97.97 }
+unlock = { earned = { medal = "gold", count = 60 }, neighbours = true }
+
+[[grid.event]]
+slot = [5, 1]
+id = "venom-t-classic"
+name = "Classic Tournament"
+mode = "tournament"
+tracks = ["wipeout-pure:Karbonis", "wipeout-pure:Sagarmartha", "wipeout-pure:Manor Top", "wipeout-pure:Mandrashee"]
+class = "venom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-r-karbonis", medal = "any" }, { event = "venom-r-sagarmartha", medal = "any" }, { event = "venom-r-manor-top", medal = "any" }, { event = "venom-r-mandrashee", medal = "any" }], earned = { medal = "gold", count = 60 } }
+
+[[grid.event]]
+slot = [3, 0]
+id = "venom-t-championship"
+name = "Championship Tournament"
+mode = "tournament"
+tracks = ["wipeout-pure:Vineta K", "wipeout-pure:Modesto Heights", "wipeout-pure:Chenghou Project", "wipeout-pure:Blue Ridge", "wipeout-pure:Sinucit", "wipeout-pure:Citta Nuova", "wipeout-pure:Sebenco Climb", "wipeout-pure:Sol 2"]
+class = "venom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-t-beta", medal = "any" }] }
+
+[[grid]]
+id = "flash-alpha"
+name = "Flash Alpha"
+
+[[grid.event]]
+slot = [1, 2]
+id = "flash-r-vineta-k"
+name = "Vineta K Race"
+mode = "race"
+track = "wipeout-pure:Vineta K"
+class = "flash"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }] }
+
+[[grid.event]]
+slot = [1, 1]
+id = "flash-tt-vineta-k"
+name = "Vineta K Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Vineta K"
+class = "flash"
+medals = { gold = 120.28, silver = 123.19, bronze = 126.10 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [2, 2]
+id = "flash-r-modesto-heights"
+name = "Modesto Heights Race"
+mode = "race"
+track = "wipeout-pure:Modesto Heights"
+class = "flash"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [3, 1]
+id = "flash-tt-modesto-heights"
+name = "Modesto Heights Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Modesto Heights"
+class = "flash"
+medals = { gold = 131.92, silver = 134.83, bronze = 137.74 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 1]
+id = "flash-r-chenghou-project"
+name = "Chenghou Project Race"
+mode = "race"
+track = "wipeout-pure:Chenghou Project"
+class = "flash"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [3, 2]
+id = "flash-tt-chenghou-project"
+name = "Chenghou Project Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Chenghou Project"
+class = "flash"
+medals = { gold = 151.32, silver = 154.23, bronze = 157.14 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 2]
+id = "flash-r-blue-ridge"
+name = "Blue Ridge Race"
+mode = "race"
+track = "wipeout-pure:Blue Ridge"
+class = "flash"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [5, 2]
+id = "flash-tt-blue-ridge"
+name = "Blue Ridge Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Blue Ridge"
+class = "flash"
+medals = { gold = 151.32, silver = 154.23, bronze = 157.14 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [2, 3]
+id = "zone-2"
+name = "Zone 2"
+mode = "zone"
+track = "wipeout-pure:Zone 2"
+medals = { gold = 26, silver = 21, bronze = 16 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }, { event = "zone-1", medal = "bronze" }], neighbours = true }
+
+[[grid.event]]
+slot = [5, 1]
+id = "flash-t-alpha"
+name = "Alpha Tournament"
+mode = "tournament"
+tracks = ["wipeout-pure:Vineta K", "wipeout-pure:Modesto Heights", "wipeout-pure:Chenghou Project", "wipeout-pure:Blue Ridge"]
+class = "flash"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }, { event = "flash-r-vineta-k", medal = "any" }, { event = "flash-r-modesto-heights", medal = "any" }, { event = "flash-r-chenghou-project", medal = "any" }, { event = "flash-r-blue-ridge", medal = "any" }] }
+
+[[grid]]
+id = "flash-beta"
+name = "Flash Beta"
+
+[[grid.event]]
+slot = [1, 0]
+id = "flash-r-sinucit"
+name = "Sinucit Race"
+mode = "race"
+track = "wipeout-pure:Sinucit"
+class = "flash"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "flash-t-alpha", medal = "any" }] }
+
+[[grid.event]]
+slot = [2, 1]
+id = "flash-tt-sinucit"
+name = "Sinucit Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Sinucit"
+class = "flash"
+medals = { gold = 188.18, silver = 191.09, bronze = 194.00 }
+unlock = { requires = [{ event = "flash-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [2, 2]
+id = "flash-r-citta-nuova"
+name = "Citta Nuova Race"
+mode = "race"
+track = "wipeout-pure:Citta Nuova"
+class = "flash"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "flash-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [3, 1]
+id = "flash-tt-citta-nuova"
+name = "Citta Nuova Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Citta Nuova"
+class = "flash"
+medals = { gold = 178.48, silver = 181.39, bronze = 184.30 }
+unlock = { requires = [{ event = "flash-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [3, 2]
+id = "flash-r-sebenco-climb"
+name = "Sebenco Climb Race"
+mode = "race"
+track = "wipeout-pure:Sebenco Climb"
+class = "flash"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "flash-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 2]
+id = "flash-tt-sebenco-climb"
+name = "Sebenco Climb Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Sebenco Climb"
+class = "flash"
+medals = { gold = 144.53, silver = 147.44, bronze = 150.35 }
+unlock = { requires = [{ event = "flash-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 1]
+id = "flash-r-sol-2"
+name = "Sol 2 Race"
+mode = "race"
+track = "wipeout-pure:Sol 2"
+class = "flash"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "flash-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 3]
+id = "flash-tt-sol-2"
+name = "Sol 2 Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Sol 2"
+class = "flash"
+medals = { gold = 130.95, silver = 133.86, bronze = 136.77 }
+unlock = { requires = [{ event = "flash-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [5, 0]
+id = "flash-t-beta"
+name = "Beta Tournament"
+mode = "tournament"
+tracks = ["wipeout-pure:Sinucit", "wipeout-pure:Citta Nuova", "wipeout-pure:Sebenco Climb", "wipeout-pure:Sol 2"]
+class = "flash"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "flash-t-alpha", medal = "any" }, { event = "flash-r-sinucit", medal = "any" }, { event = "flash-r-citta-nuova", medal = "any" }, { event = "flash-r-sebenco-climb", medal = "any" }, { event = "flash-r-sol-2", medal = "any" }] }
+
+[[grid]]
+id = "flash-classic"
+name = "Flash Classic and Championship"
+
+[[grid.event]]
+slot = [1, 2]
+id = "flash-r-karbonis"
+name = "Karbonis Race"
+mode = "race"
+track = "wipeout-pure:Karbonis"
+class = "flash"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }], earned = { medal = "gold", count = 10 } }
+
+[[grid.event]]
+slot = [1, 1]
+id = "flash-tt-karbonis"
+name = "Karbonis Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Karbonis"
+class = "flash"
+medals = { gold = 107.67, silver = 110.58, bronze = 113.49 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }], earned = { medal = "gold", count = 10 }, neighbours = true }
+
+[[grid.event]]
+slot = [2, 2]
+id = "flash-r-sagarmartha"
+name = "Sagarmartha Race"
+mode = "race"
+track = "wipeout-pure:Sagarmartha"
+class = "flash"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }], earned = { medal = "gold", count = 25 }, neighbours = true }
+
+[[grid.event]]
+slot = [2, 1]
+id = "flash-tt-sagarmartha"
+name = "Sagarmartha Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Sagarmartha"
+class = "flash"
+medals = { gold = 125.13, silver = 128.04, bronze = 130.95 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }], earned = { medal = "gold", count = 25 }, neighbours = true }
+
+[[grid.event]]
+slot = [3, 2]
+id = "flash-r-manor-top"
+name = "Manor Top Race"
+mode = "race"
+track = "wipeout-pure:Manor Top"
+class = "flash"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }], earned = { medal = "gold", count = 40 }, neighbours = true }
+
+[[grid.event]]
+slot = [4, 2]
+id = "flash-tt-manor-top"
+name = "Manor Top Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Manor Top"
+class = "flash"
+medals = { gold = 137.74, silver = 140.65, bronze = 143.56 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }], earned = { medal = "gold", count = 40 }, neighbours = true }
+
+[[grid.event]]
+slot = [4, 1]
+id = "flash-r-mandrashee"
+name = "Mandrashee Race"
+mode = "race"
+track = "wipeout-pure:Mandrashee"
+class = "flash"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }], earned = { medal = "gold", count = 60 }, neighbours = true }
+
+[[grid.event]]
+slot = [5, 2]
+id = "flash-tt-mandrashee"
+name = "Mandrashee Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Mandrashee"
+class = "flash"
+medals = { gold = 109.61, silver = 112.52, bronze = 115.43 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }], earned = { medal = "gold", count = 60 }, neighbours = true }
+
+[[grid.event]]
+slot = [5, 1]
+id = "flash-t-classic"
+name = "Classic Tournament"
+mode = "tournament"
+tracks = ["wipeout-pure:Karbonis", "wipeout-pure:Sagarmartha", "wipeout-pure:Manor Top", "wipeout-pure:Mandrashee"]
+class = "flash"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "venom-t-championship", medal = "any" }, { event = "flash-r-karbonis", medal = "any" }, { event = "flash-r-sagarmartha", medal = "any" }, { event = "flash-r-manor-top", medal = "any" }, { event = "flash-r-mandrashee", medal = "any" }], earned = { medal = "gold", count = 60 } }
+
+[[grid.event]]
+slot = [3, 0]
+id = "flash-t-championship"
+name = "Championship Tournament"
+mode = "tournament"
+tracks = ["wipeout-pure:Vineta K", "wipeout-pure:Modesto Heights", "wipeout-pure:Chenghou Project", "wipeout-pure:Blue Ridge", "wipeout-pure:Sinucit", "wipeout-pure:Citta Nuova", "wipeout-pure:Sebenco Climb", "wipeout-pure:Sol 2"]
+class = "flash"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "flash-t-beta", medal = "any" }] }
+
+[[grid]]
+id = "rapier-alpha"
+name = "Rapier Alpha"
+
+[[grid.event]]
+slot = [1, 2]
+id = "rapier-r-vineta-k"
+name = "Vineta K Race"
+mode = "race"
+track = "wipeout-pure:Vineta K"
+class = "rapier"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }] }
+
+[[grid.event]]
+slot = [1, 1]
+id = "rapier-tt-vineta-k"
+name = "Vineta K Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Vineta K"
+class = "rapier"
+medals = { gold = 105.73, silver = 108.64, bronze = 111.55 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [2, 2]
+id = "rapier-r-modesto-heights"
+name = "Modesto Heights Race"
+mode = "race"
+track = "wipeout-pure:Modesto Heights"
+class = "rapier"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [3, 1]
+id = "rapier-tt-modesto-heights"
+name = "Modesto Heights Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Modesto Heights"
+class = "rapier"
+medals = { gold = 116.40, silver = 119.31, bronze = 122.22 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 1]
+id = "rapier-r-chenghou-project"
+name = "Chenghou Project Race"
+mode = "race"
+track = "wipeout-pure:Chenghou Project"
+class = "rapier"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [3, 2]
+id = "rapier-tt-chenghou-project"
+name = "Chenghou Project Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Chenghou Project"
+class = "rapier"
+medals = { gold = 135.80, silver = 138.71, bronze = 141.62 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 2]
+id = "rapier-r-blue-ridge"
+name = "Blue Ridge Race"
+mode = "race"
+track = "wipeout-pure:Blue Ridge"
+class = "rapier"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [5, 2]
+id = "rapier-tt-blue-ridge"
+name = "Blue Ridge Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Blue Ridge"
+class = "rapier"
+medals = { gold = 135.80, silver = 138.71, bronze = 141.62 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [2, 3]
+id = "zone-3"
+name = "Zone 3"
+mode = "zone"
+track = "wipeout-pure:Zone 3"
+medals = { gold = 31, silver = 26, bronze = 16 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }, { event = "zone-2", medal = "silver" }], neighbours = true }
+
+[[grid.event]]
+slot = [5, 1]
+id = "rapier-t-alpha"
+name = "Alpha Tournament"
+mode = "tournament"
+tracks = ["wipeout-pure:Vineta K", "wipeout-pure:Modesto Heights", "wipeout-pure:Chenghou Project", "wipeout-pure:Blue Ridge"]
+class = "rapier"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }, { event = "rapier-r-vineta-k", medal = "any" }, { event = "rapier-r-modesto-heights", medal = "any" }, { event = "rapier-r-chenghou-project", medal = "any" }, { event = "rapier-r-blue-ridge", medal = "any" }] }
+
+[[grid]]
+id = "rapier-beta"
+name = "Rapier Beta"
+
+[[grid.event]]
+slot = [1, 0]
+id = "rapier-r-sinucit"
+name = "Sinucit Race"
+mode = "race"
+track = "wipeout-pure:Sinucit"
+class = "rapier"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "rapier-t-alpha", medal = "any" }] }
+
+[[grid.event]]
+slot = [2, 1]
+id = "rapier-tt-sinucit"
+name = "Sinucit Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Sinucit"
+class = "rapier"
+medals = { gold = 159.08, silver = 161.99, bronze = 164.90 }
+unlock = { requires = [{ event = "rapier-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [2, 2]
+id = "rapier-r-citta-nuova"
+name = "Citta Nuova Race"
+mode = "race"
+track = "wipeout-pure:Citta Nuova"
+class = "rapier"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "rapier-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [3, 1]
+id = "rapier-tt-citta-nuova"
+name = "Citta Nuova Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Citta Nuova"
+class = "rapier"
+medals = { gold = 159.08, silver = 161.99, bronze = 164.90 }
+unlock = { requires = [{ event = "rapier-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [3, 2]
+id = "rapier-r-sebenco-climb"
+name = "Sebenco Climb Race"
+mode = "race"
+track = "wipeout-pure:Sebenco Climb"
+class = "rapier"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "rapier-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 2]
+id = "rapier-tt-sebenco-climb"
+name = "Sebenco Climb Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Sebenco Climb"
+class = "rapier"
+medals = { gold = 129.98, silver = 132.89, bronze = 135.80 }
+unlock = { requires = [{ event = "rapier-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 1]
+id = "rapier-r-sol-2"
+name = "Sol 2 Race"
+mode = "race"
+track = "wipeout-pure:Sol 2"
+class = "rapier"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "rapier-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 3]
+id = "rapier-tt-sol-2"
+name = "Sol 2 Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Sol 2"
+class = "rapier"
+medals = { gold = 111.55, silver = 114.46, bronze = 117.37 }
+unlock = { requires = [{ event = "rapier-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [5, 0]
+id = "rapier-t-beta"
+name = "Beta Tournament"
+mode = "tournament"
+tracks = ["wipeout-pure:Sinucit", "wipeout-pure:Citta Nuova", "wipeout-pure:Sebenco Climb", "wipeout-pure:Sol 2"]
+class = "rapier"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "rapier-t-alpha", medal = "any" }, { event = "rapier-r-sinucit", medal = "any" }, { event = "rapier-r-citta-nuova", medal = "any" }, { event = "rapier-r-sebenco-climb", medal = "any" }, { event = "rapier-r-sol-2", medal = "any" }] }
+
+[[grid]]
+id = "rapier-classic"
+name = "Rapier Classic and Championship"
+
+[[grid.event]]
+slot = [1, 2]
+id = "rapier-r-karbonis"
+name = "Karbonis Race"
+mode = "race"
+track = "wipeout-pure:Karbonis"
+class = "rapier"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }], earned = { medal = "gold", count = 10 } }
+
+[[grid.event]]
+slot = [1, 1]
+id = "rapier-tt-karbonis"
+name = "Karbonis Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Karbonis"
+class = "rapier"
+medals = { gold = 97.00, silver = 99.91, bronze = 102.82 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }], earned = { medal = "gold", count = 10 }, neighbours = true }
+
+[[grid.event]]
+slot = [2, 2]
+id = "rapier-r-sagarmartha"
+name = "Sagarmartha Race"
+mode = "race"
+track = "wipeout-pure:Sagarmartha"
+class = "rapier"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }], earned = { medal = "gold", count = 25 }, neighbours = true }
+
+[[grid.event]]
+slot = [2, 1]
+id = "rapier-tt-sagarmartha"
+name = "Sagarmartha Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Sagarmartha"
+class = "rapier"
+medals = { gold = 108.64, silver = 111.55, bronze = 114.46 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }], earned = { medal = "gold", count = 25 }, neighbours = true }
+
+[[grid.event]]
+slot = [3, 2]
+id = "rapier-r-manor-top"
+name = "Manor Top Race"
+mode = "race"
+track = "wipeout-pure:Manor Top"
+class = "rapier"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }], earned = { medal = "gold", count = 40 }, neighbours = true }
+
+[[grid.event]]
+slot = [4, 2]
+id = "rapier-tt-manor-top"
+name = "Manor Top Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Manor Top"
+class = "rapier"
+medals = { gold = 120.28, silver = 123.19, bronze = 126.10 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }], earned = { medal = "gold", count = 40 }, neighbours = true }
+
+[[grid.event]]
+slot = [4, 1]
+id = "rapier-r-mandrashee"
+name = "Mandrashee Race"
+mode = "race"
+track = "wipeout-pure:Mandrashee"
+class = "rapier"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }], earned = { medal = "gold", count = 60 }, neighbours = true }
+
+[[grid.event]]
+slot = [5, 2]
+id = "rapier-tt-mandrashee"
+name = "Mandrashee Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Mandrashee"
+class = "rapier"
+medals = { gold = 97.00, silver = 99.91, bronze = 102.82 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }], earned = { medal = "gold", count = 60 }, neighbours = true }
+
+[[grid.event]]
+slot = [5, 1]
+id = "rapier-t-classic"
+name = "Classic Tournament"
+mode = "tournament"
+tracks = ["wipeout-pure:Karbonis", "wipeout-pure:Sagarmartha", "wipeout-pure:Manor Top", "wipeout-pure:Mandrashee"]
+class = "rapier"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "flash-t-championship", medal = "any" }, { event = "rapier-r-karbonis", medal = "any" }, { event = "rapier-r-sagarmartha", medal = "any" }, { event = "rapier-r-manor-top", medal = "any" }, { event = "rapier-r-mandrashee", medal = "any" }], earned = { medal = "gold", count = 60 } }
+
+[[grid.event]]
+slot = [3, 0]
+id = "rapier-t-championship"
+name = "Championship Tournament"
+mode = "tournament"
+tracks = ["wipeout-pure:Vineta K", "wipeout-pure:Modesto Heights", "wipeout-pure:Chenghou Project", "wipeout-pure:Blue Ridge", "wipeout-pure:Sinucit", "wipeout-pure:Citta Nuova", "wipeout-pure:Sebenco Climb", "wipeout-pure:Sol 2"]
+class = "rapier"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "rapier-t-beta", medal = "any" }] }
+
+[[grid]]
+id = "phantom-alpha"
+name = "Phantom Alpha"
+
+[[grid.event]]
+slot = [1, 2]
+id = "phantom-r-vineta-k"
+name = "Vineta K Race"
+mode = "race"
+track = "wipeout-pure:Vineta K"
+class = "phantom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }] }
+
+[[grid.event]]
+slot = [1, 1]
+id = "phantom-tt-vineta-k"
+name = "Vineta K Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Vineta K"
+class = "phantom"
+medals = { gold = 118.34, silver = 121.25, bronze = 124.16 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [2, 2]
+id = "phantom-r-modesto-heights"
+name = "Modesto Heights Race"
+mode = "race"
+track = "wipeout-pure:Modesto Heights"
+class = "phantom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [3, 1]
+id = "phantom-tt-modesto-heights"
+name = "Modesto Heights Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Modesto Heights"
+class = "phantom"
+medals = { gold = 133.86, silver = 136.77, bronze = 139.68 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 1]
+id = "phantom-r-chenghou-project"
+name = "Chenghou Project Race"
+mode = "race"
+track = "wipeout-pure:Chenghou Project"
+class = "phantom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [3, 2]
+id = "phantom-tt-chenghou-project"
+name = "Chenghou Project Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Chenghou Project"
+class = "phantom"
+medals = { gold = 158.11, silver = 161.02, bronze = 163.93 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 2]
+id = "phantom-r-blue-ridge"
+name = "Blue Ridge Race"
+mode = "race"
+track = "wipeout-pure:Blue Ridge"
+class = "phantom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [5, 2]
+id = "phantom-tt-blue-ridge"
+name = "Blue Ridge Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Blue Ridge"
+class = "phantom"
+medals = { gold = 158.11, silver = 161.02, bronze = 163.93 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [2, 3]
+id = "zone-4"
+name = "Zone 4"
+mode = "zone"
+track = "wipeout-pure:Zone 4"
+medals = { gold = 31, silver = 26, bronze = 16 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }, { event = "zone-3", medal = "gold" }], neighbours = true }
+
+[[grid.event]]
+slot = [5, 1]
+id = "phantom-t-alpha"
+name = "Alpha Tournament"
+mode = "tournament"
+tracks = ["wipeout-pure:Vineta K", "wipeout-pure:Modesto Heights", "wipeout-pure:Chenghou Project", "wipeout-pure:Blue Ridge"]
+class = "phantom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }, { event = "phantom-r-vineta-k", medal = "any" }, { event = "phantom-r-modesto-heights", medal = "any" }, { event = "phantom-r-chenghou-project", medal = "any" }, { event = "phantom-r-blue-ridge", medal = "any" }] }
+
+[[grid]]
+id = "phantom-beta"
+name = "Phantom Beta"
+
+[[grid.event]]
+slot = [1, 0]
+id = "phantom-r-sinucit"
+name = "Sinucit Race"
+mode = "race"
+track = "wipeout-pure:Sinucit"
+class = "phantom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "phantom-t-alpha", medal = "any" }] }
+
+[[grid.event]]
+slot = [2, 1]
+id = "phantom-tt-sinucit"
+name = "Sinucit Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Sinucit"
+class = "phantom"
+medals = { gold = 190.12, silver = 193.03, bronze = 195.94 }
+unlock = { requires = [{ event = "phantom-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [2, 2]
+id = "phantom-r-citta-nuova"
+name = "Citta Nuova Race"
+mode = "race"
+track = "wipeout-pure:Citta Nuova"
+class = "phantom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "phantom-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [3, 1]
+id = "phantom-tt-citta-nuova"
+name = "Citta Nuova Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Citta Nuova"
+class = "phantom"
+medals = { gold = 184.30, silver = 187.21, bronze = 190.12 }
+unlock = { requires = [{ event = "phantom-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [3, 2]
+id = "phantom-r-sebenco-climb"
+name = "Sebenco Climb Race"
+mode = "race"
+track = "wipeout-pure:Sebenco Climb"
+class = "phantom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "phantom-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 2]
+id = "phantom-tt-sebenco-climb"
+name = "Sebenco Climb Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Sebenco Climb"
+class = "phantom"
+medals = { gold = 153.26, silver = 156.17, bronze = 159.08 }
+unlock = { requires = [{ event = "phantom-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 1]
+id = "phantom-r-sol-2"
+name = "Sol 2 Race"
+mode = "race"
+track = "wipeout-pure:Sol 2"
+class = "phantom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "phantom-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [4, 3]
+id = "phantom-tt-sol-2"
+name = "Sol 2 Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Sol 2"
+class = "phantom"
+medals = { gold = 131.92, silver = 134.83, bronze = 137.74 }
+unlock = { requires = [{ event = "phantom-t-alpha", medal = "any" }], neighbours = true }
+
+[[grid.event]]
+slot = [5, 0]
+id = "phantom-t-beta"
+name = "Beta Tournament"
+mode = "tournament"
+tracks = ["wipeout-pure:Sinucit", "wipeout-pure:Citta Nuova", "wipeout-pure:Sebenco Climb", "wipeout-pure:Sol 2"]
+class = "phantom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "phantom-t-alpha", medal = "any" }, { event = "phantom-r-sinucit", medal = "any" }, { event = "phantom-r-citta-nuova", medal = "any" }, { event = "phantom-r-sebenco-climb", medal = "any" }, { event = "phantom-r-sol-2", medal = "any" }] }
+
+[[grid]]
+id = "phantom-classic"
+name = "Phantom Classic and Championship"
+
+[[grid.event]]
+slot = [1, 2]
+id = "phantom-r-karbonis"
+name = "Karbonis Race"
+mode = "race"
+track = "wipeout-pure:Karbonis"
+class = "phantom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }], earned = { medal = "gold", count = 10 } }
+
+[[grid.event]]
+slot = [1, 1]
+id = "phantom-tt-karbonis"
+name = "Karbonis Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Karbonis"
+class = "phantom"
+medals = { gold = 117.37, silver = 120.28, bronze = 123.19 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }], earned = { medal = "gold", count = 10 }, neighbours = true }
+
+[[grid.event]]
+slot = [2, 2]
+id = "phantom-r-sagarmartha"
+name = "Sagarmartha Race"
+mode = "race"
+track = "wipeout-pure:Sagarmartha"
+class = "phantom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }], earned = { medal = "gold", count = 25 }, neighbours = true }
+
+[[grid.event]]
+slot = [2, 1]
+id = "phantom-tt-sagarmartha"
+name = "Sagarmartha Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Sagarmartha"
+class = "phantom"
+medals = { gold = 125.13, silver = 128.04, bronze = 130.95 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }], earned = { medal = "gold", count = 25 }, neighbours = true }
+
+[[grid.event]]
+slot = [3, 2]
+id = "phantom-r-manor-top"
+name = "Manor Top Race"
+mode = "race"
+track = "wipeout-pure:Manor Top"
+class = "phantom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }], earned = { medal = "gold", count = 40 }, neighbours = true }
+
+[[grid.event]]
+slot = [4, 2]
+id = "phantom-tt-manor-top"
+name = "Manor Top Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Manor Top"
+class = "phantom"
+medals = { gold = 143.56, silver = 146.47, bronze = 149.38 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }], earned = { medal = "gold", count = 40 }, neighbours = true }
+
+[[grid.event]]
+slot = [4, 1]
+id = "phantom-r-mandrashee"
+name = "Mandrashee Race"
+mode = "race"
+track = "wipeout-pure:Mandrashee"
+class = "phantom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }], earned = { medal = "gold", count = 60 }, neighbours = true }
+
+[[grid.event]]
+slot = [5, 2]
+id = "phantom-tt-mandrashee"
+name = "Mandrashee Time Trial"
+mode = "time_trial"
+track = "wipeout-pure:Mandrashee"
+class = "phantom"
+medals = { gold = 111.55, silver = 114.46, bronze = 117.37 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }], earned = { medal = "gold", count = 60 }, neighbours = true }
+
+[[grid.event]]
+slot = [5, 1]
+id = "phantom-t-classic"
+name = "Classic Tournament"
+mode = "tournament"
+tracks = ["wipeout-pure:Karbonis", "wipeout-pure:Sagarmartha", "wipeout-pure:Manor Top", "wipeout-pure:Mandrashee"]
+class = "phantom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }, { event = "phantom-r-karbonis", medal = "any" }, { event = "phantom-r-sagarmartha", medal = "any" }, { event = "phantom-r-manor-top", medal = "any" }, { event = "phantom-r-mandrashee", medal = "any" }], earned = { medal = "gold", count = 60 } }
+
+[[grid.event]]
+slot = [3, 0]
+id = "phantom-t-championship"
+name = "Championship Tournament"
+mode = "tournament"
+tracks = ["wipeout-pure:Vineta K", "wipeout-pure:Modesto Heights", "wipeout-pure:Chenghou Project", "wipeout-pure:Blue Ridge", "wipeout-pure:Sinucit", "wipeout-pure:Citta Nuova", "wipeout-pure:Sebenco Climb", "wipeout-pure:Sol 2"]
+class = "phantom"
+medals = { gold = 1, silver = 2, bronze = 3 }
+unlock = { requires = [{ event = "phantom-t-beta", medal = "any" }] }

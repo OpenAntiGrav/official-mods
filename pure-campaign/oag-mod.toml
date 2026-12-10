@@ -1,0 +1,17 @@
+# Pure Campaign: Wipeout Pure's campaign, played on Wipeout Pulse. Needs a Wipeout Pure disc.
+# LOCAL BRANCH ONLY, never push or publish: the medal targets are derived from Pure's own
+# numbers, and this repository is public.
+
+toml-schema = { location = "https://openantigrav.pages.dev/mods/schemas/v1/mod.tosd", version = "1.0.0" }
+
+[mod]
+id = "oag.pure-campaign"
+name = "Pure Campaign"
+version = "1.0.0"
+authors = ["The OpenAntiGrav contributors"]
+license = "MIT OR Apache-2.0"
+description = "Wipeout Pure's campaign on Wipeout Pulse PSP: its tournaments, races, time trials and Zone circuits, with your Pulse craft. Needs a Wipeout Pure disc."
+repository = "https://github.com/OpenAntiGrav/official-mods"
+keywords = ["game-mode", "crossover"]
+titles = ["wipeout-pulse"]
+needs-titles = ["wipeout-pure"]
