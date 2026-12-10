@@ -26,7 +26,7 @@ kind = "choice"
 label = "MODE"
 string_id = "OAG_RACE_MODE"
 setting = "mod.oag.remix.mode"
-values_from = "race_modes"
+values_from = { query = "modes_of", of = "mod.oag.remix.craft_title", track_title = "mod.oag.remix.track_title" }
 
 # Every class any title on this machine authors, not one title's ladder: a mixed grid is
 # not held to one title's rungs. VENOM and ELITE until a pick is saved, the RACE page's
