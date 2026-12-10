@@ -1,6 +1,5 @@
 # Pure Campaign: Wipeout Pure's campaign, played on Wipeout Pulse. Needs a Wipeout Pure disc.
-# LOCAL BRANCH ONLY, never push or publish: the medal targets are derived from Pure's own
-# numbers, and this repository is public.
+# Off until switched on in MODS, so the PURE campaign is never listed unasked.
 
 toml-schema = { location = "https://openantigrav.pages.dev/mods/schemas/v1/mod.tosd", version = "1.0.0" }
 
@@ -15,3 +14,4 @@ repository = "https://github.com/OpenAntiGrav/official-mods"
 keywords = ["game-mode", "crossover"]
 titles = ["wipeout-pulse"]
 needs-titles = ["wipeout-pure"]
+default-enabled = false

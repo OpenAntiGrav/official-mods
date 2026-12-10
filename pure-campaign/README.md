@@ -4,8 +4,14 @@ Wipeout Pure's campaign, played on Wipeout Pulse with Pulse's craft on Pure's ci
 CAMPAIGN lists it as PURE. Wipeout Pulse **PSP** only; it needs a Wipeout Pure disc image on the
 same machine. Without one it is not offered.
 
-**Local branch only.** The medal targets are derived from Pure's own (times 3 % tighter, Zone
-counts 3 % higher), so this mod is never pushed or published.
+**Off by default**: switch it on in MODS. Medal targets follow Pure's, set 3 % tighter (times
+lower, Zone counts higher), since Pulse's handling is not Pure's.
+
+![The PURE campaign's grid on Wipeout Pulse: a hex of tournament, race, time trial and Zone cells.](cell-selection.png)
+
+![A Pulse field on Vineta K from Wipeout Pure, a few seconds into a PURE campaign race.](race-vineta-k.png)
+
+![A Pulse field on Modesto Heights from Wipeout Pure, a few seconds into a PURE campaign race.](race-modesto-heights.png)
 
 | | |
 | --- | --- |
