@@ -245,7 +245,7 @@ medals = { gold = 106.70, silver = 109.61, bronze = 112.52 }
 unlock = { earned = { medal = "gold", count = 25 }, neighbours = true }
 
 [[grid.event]]
-slot = [3, 2]
+slot = [3, 1]
 id = "venom-r-manor-top"
 name = "Manor Top Race"
 mode = "race"
@@ -546,7 +546,7 @@ medals = { gold = 125.13, silver = 128.04, bronze = 130.95 }
 unlock = { requires = [{ event = "venom-t-championship", medal = "any" }], earned = { medal = "gold", count = 25 }, neighbours = true }
 
 [[grid.event]]
-slot = [3, 2]
+slot = [3, 1]
 id = "flash-r-manor-top"
 name = "Manor Top Race"
 mode = "race"
@@ -847,7 +847,7 @@ medals = { gold = 108.64, silver = 111.55, bronze = 114.46 }
 unlock = { requires = [{ event = "flash-t-championship", medal = "any" }], earned = { medal = "gold", count = 25 }, neighbours = true }
 
 [[grid.event]]
-slot = [3, 2]
+slot = [3, 1]
 id = "rapier-r-manor-top"
 name = "Manor Top Race"
 mode = "race"
@@ -1148,7 +1148,7 @@ medals = { gold = 125.13, silver = 128.04, bronze = 130.95 }
 unlock = { requires = [{ event = "rapier-t-championship", medal = "any" }], earned = { medal = "gold", count = 25 }, neighbours = true }
 
 [[grid.event]]
-slot = [3, 2]
+slot = [3, 1]
 id = "phantom-r-manor-top"
 name = "Manor Top Race"
 mode = "race"
