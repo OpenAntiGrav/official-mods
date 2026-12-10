@@ -17,7 +17,7 @@ lower, Zone counts higher), since Pulse's handling is not Pure's.
 | --- | --- |
 | Grids | 12: Alpha, Beta and Classic for Venom, Flash, Rapier and Phantom (Vector is left out) |
 | Events | 116: 48 races, 48 time trials, 16 tournaments, 4 Zone |
-| Zone | One a class, on its Alpha grid: Zone 1 (Venom) to Zone 4 (Phantom). Zone 2 needs bronze on Zone 1, Zone 3 silver on Zone 2, Zone 4 gold on Zone 3 |
-| Unlocks | Beta behind the Alpha tournament, the Championship behind the Beta tournament, a class behind the previous Championship, Classic circuits at 10, 25, 40 and 60 golds |
+| Zone | One a class, on its Alpha grid: Zone 1 (Venom) to Zone 4 (Phantom) |
+| Unlocks | Each grid opens on half the previous grid's medal points (gold 3, silver 2, bronze 1), the way Pulse's own grids do; its first cell is open, the rest open by Pulse's neighbour rule. Zone 2 needs bronze on Zone 1, Zone 3 silver on Zone 2, Zone 4 gold on Zone 3 |
 
 The whole mod is `oag-mod.toml` and `campaigns/pure.toml`. It ships no game files.
