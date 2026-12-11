@@ -10,7 +10,7 @@ name = "Race Remix"
 version = "1.0.0"
 authors = ["The OpenAntiGrav contributors"]
 license = "MIT OR Apache-2.0"
-description = "RACE REMIX: race any title's track with any title's craft, from every disc you own."
+description = "Mix tracks and craft across games"
 repository = "https://github.com/OpenAntiGrav/official-mods"
 keywords = ["game-mode", "crossover", "menu"]
 # A remix is one title's track with another's craft, so a build that can only ever read one
