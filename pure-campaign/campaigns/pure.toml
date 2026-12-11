@@ -8,7 +8,7 @@ toml-schema = { location = "https://openantigrav.pages.dev/mods/schemas/v1/campa
 id = "pure"
 name = "PURE"
 platforms = ["psp"]
-description = "Wipeout Pure's events on its own circuits, with your Pulse craft"
+description = "Race Wipeout Pure's circuits"
 reveal = "locked"
 
 [[grid]]
