@@ -1,4 +1,4 @@
-# Pure Campaign (`oag.pure-campaign`)
+# Pure Campaign in Pulse (`oag.pure-campaign`)
 
 Wipeout Pure's campaign, played on Wipeout Pulse with Pulse's craft on Pure's circuits. RACE
 CAMPAIGN lists it as PURE. Wipeout Pulse **PSP** only; it needs a Wipeout Pure disc image on the
