@@ -1,6 +1,12 @@
 # PURE: Wipeout Pure's campaign on Pulse craft and Pure's circuits.
 # Needs a Wipeout Pure disc beside the Pulse one.
 # Three grids a class: Alpha league, Beta league, Classic with the Championship.
+#
+# Each grid races four circuits twice, and no two neighbouring single-circuit hexes share one. Every grid
+# swaps two of its four time trials: one for a Head to Head, one for a Speed Lap.
+# Head to Head: one opponent, gold for first, bronze for second (two craft, so no silver).
+# Speed Lap: the circuit and class's time trial medals divided by its laps (3 Venom, 4 Flash and
+# Rapier, 5 Phantom), to 0.01 s; Pure's own campaign has neither mode.
 
 toml-schema = { location = "https://openantigrav.pages.dev/mods/schemas/v1/campaign.tosd", version = "1.0.0" }
 
@@ -26,7 +32,7 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 unlock = { open = true }
 
 [[grid.event]]
-slot = [1, 1]
+slot = [3, 1]
 id = "venom-tt-vineta-k"
 name = "Vineta K Time Trial"
 mode = "time_trial"
@@ -44,13 +50,13 @@ class = "venom"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [3, 1]
-id = "venom-tt-modesto-heights"
-name = "Modesto Heights Time Trial"
-mode = "time_trial"
+slot = [4, 2]
+id = "venom-sl-modesto-heights"
+name = "Modesto Heights Speed Lap"
+mode = "speed_lap"
 track = "wipeout-pure:Modesto Heights"
 class = "venom"
-medals = { gold = 109.61, silver = 112.52, bronze = 115.43 }
+medals = { gold = 36.54, silver = 37.51, bronze = 38.48 }
 
 [[grid.event]]
 slot = [4, 1]
@@ -71,7 +77,7 @@ class = "venom"
 medals = { gold = 130.95, silver = 133.86, bronze = 136.77 }
 
 [[grid.event]]
-slot = [4, 2]
+slot = [1, 1]
 id = "venom-r-blue-ridge"
 name = "Blue Ridge Race"
 mode = "race"
@@ -81,12 +87,12 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
 slot = [5, 2]
-id = "venom-tt-blue-ridge"
-name = "Blue Ridge Time Trial"
-mode = "time_trial"
+id = "venom-h2h-blue-ridge"
+name = "Blue Ridge Head to Head"
+mode = "head2head"
 track = "wipeout-pure:Blue Ridge"
 class = "venom"
-medals = { gold = 127.07, silver = 129.98, bronze = 132.89 }
+medals = { gold = 1, bronze = 2 }
 
 [[grid.event]]
 slot = [2, 3]
@@ -122,7 +128,7 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 unlock = { open = true }
 
 [[grid.event]]
-slot = [2, 1]
+slot = [3, 1]
 id = "venom-tt-sinucit"
 name = "Sinucit Time Trial"
 mode = "time_trial"
@@ -140,13 +146,13 @@ class = "venom"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [3, 1]
-id = "venom-tt-citta-nuova"
-name = "Citta Nuova Time Trial"
-mode = "time_trial"
+slot = [4, 2]
+id = "venom-sl-citta-nuova"
+name = "Citta Nuova Speed Lap"
+mode = "speed_lap"
 track = "wipeout-pure:Citta Nuova"
 class = "venom"
-medals = { gold = 144.53, silver = 147.44, bronze = 150.35 }
+medals = { gold = 48.18, silver = 49.15, bronze = 50.12 }
 
 [[grid.event]]
 slot = [3, 2]
@@ -158,7 +164,7 @@ class = "venom"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [4, 2]
+slot = [2, 1]
 id = "venom-tt-sebenco-climb"
 name = "Sebenco Climb Time Trial"
 mode = "time_trial"
@@ -177,12 +183,12 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
 slot = [4, 3]
-id = "venom-tt-sol-2"
-name = "Sol 2 Time Trial"
-mode = "time_trial"
+id = "venom-h2h-sol-2"
+name = "Sol 2 Head to Head"
+mode = "head2head"
 track = "wipeout-pure:Sol 2"
 class = "venom"
-medals = { gold = 111.55, silver = 114.46, bronze = 117.37 }
+medals = { gold = 1, bronze = 2 }
 
 [[grid.event]]
 slot = [5, 0]
@@ -210,7 +216,7 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 unlock = { open = true }
 
 [[grid.event]]
-slot = [1, 1]
+slot = [2, 1]
 id = "venom-tt-karbonis"
 name = "Karbonis Time Trial"
 mode = "time_trial"
@@ -228,13 +234,13 @@ class = "venom"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [2, 1]
-id = "venom-tt-sagarmartha"
-name = "Sagarmartha Time Trial"
-mode = "time_trial"
+slot = [4, 2]
+id = "venom-sl-sagarmartha"
+name = "Sagarmartha Speed Lap"
+mode = "speed_lap"
 track = "wipeout-pure:Sagarmartha"
 class = "venom"
-medals = { gold = 106.70, silver = 109.61, bronze = 112.52 }
+medals = { gold = 35.57, silver = 36.54, bronze = 37.51 }
 
 [[grid.event]]
 slot = [3, 1]
@@ -246,7 +252,7 @@ class = "venom"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [4, 2]
+slot = [1, 1]
 id = "venom-tt-manor-top"
 name = "Manor Top Time Trial"
 mode = "time_trial"
@@ -265,12 +271,12 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
 slot = [5, 2]
-id = "venom-tt-mandrashee"
-name = "Mandrashee Time Trial"
-mode = "time_trial"
+id = "venom-h2h-mandrashee"
+name = "Mandrashee Head to Head"
+mode = "head2head"
 track = "wipeout-pure:Mandrashee"
 class = "venom"
-medals = { gold = 92.15, silver = 95.06, bronze = 97.97 }
+medals = { gold = 1, bronze = 2 }
 
 [[grid.event]]
 slot = [5, 1]
@@ -307,13 +313,13 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 unlock = { open = true }
 
 [[grid.event]]
-slot = [1, 1]
-id = "flash-tt-vineta-k"
-name = "Vineta K Time Trial"
-mode = "time_trial"
+slot = [3, 1]
+id = "flash-h2h-vineta-k"
+name = "Vineta K Head to Head"
+mode = "head2head"
 track = "wipeout-pure:Vineta K"
 class = "flash"
-medals = { gold = 120.28, silver = 123.19, bronze = 126.10 }
+medals = { gold = 1, bronze = 2 }
 
 [[grid.event]]
 slot = [2, 2]
@@ -325,7 +331,7 @@ class = "flash"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [3, 1]
+slot = [4, 2]
 id = "flash-tt-modesto-heights"
 name = "Modesto Heights Time Trial"
 mode = "time_trial"
@@ -344,15 +350,15 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
 slot = [3, 2]
-id = "flash-tt-chenghou-project"
-name = "Chenghou Project Time Trial"
-mode = "time_trial"
+id = "flash-sl-chenghou-project"
+name = "Chenghou Project Speed Lap"
+mode = "speed_lap"
 track = "wipeout-pure:Chenghou Project"
 class = "flash"
-medals = { gold = 151.32, silver = 154.23, bronze = 157.14 }
+medals = { gold = 37.83, silver = 38.56, bronze = 39.29 }
 
 [[grid.event]]
-slot = [4, 2]
+slot = [1, 1]
 id = "flash-r-blue-ridge"
 name = "Blue Ridge Race"
 mode = "race"
@@ -404,13 +410,13 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 unlock = { open = true }
 
 [[grid.event]]
-slot = [2, 1]
-id = "flash-tt-sinucit"
-name = "Sinucit Time Trial"
-mode = "time_trial"
+slot = [3, 1]
+id = "flash-h2h-sinucit"
+name = "Sinucit Head to Head"
+mode = "head2head"
 track = "wipeout-pure:Sinucit"
 class = "flash"
-medals = { gold = 188.18, silver = 191.09, bronze = 194.00 }
+medals = { gold = 1, bronze = 2 }
 
 [[grid.event]]
 slot = [2, 2]
@@ -422,7 +428,7 @@ class = "flash"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [3, 1]
+slot = [4, 2]
 id = "flash-tt-citta-nuova"
 name = "Citta Nuova Time Trial"
 mode = "time_trial"
@@ -440,13 +446,13 @@ class = "flash"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [4, 2]
-id = "flash-tt-sebenco-climb"
-name = "Sebenco Climb Time Trial"
-mode = "time_trial"
+slot = [2, 1]
+id = "flash-sl-sebenco-climb"
+name = "Sebenco Climb Speed Lap"
+mode = "speed_lap"
 track = "wipeout-pure:Sebenco Climb"
 class = "flash"
-medals = { gold = 144.53, silver = 147.44, bronze = 150.35 }
+medals = { gold = 36.13, silver = 36.86, bronze = 37.59 }
 
 [[grid.event]]
 slot = [4, 1]
@@ -492,13 +498,13 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 unlock = { open = true }
 
 [[grid.event]]
-slot = [1, 1]
-id = "flash-tt-karbonis"
-name = "Karbonis Time Trial"
-mode = "time_trial"
+slot = [2, 1]
+id = "flash-h2h-karbonis"
+name = "Karbonis Head to Head"
+mode = "head2head"
 track = "wipeout-pure:Karbonis"
 class = "flash"
-medals = { gold = 107.67, silver = 110.58, bronze = 113.49 }
+medals = { gold = 1, bronze = 2 }
 
 [[grid.event]]
 slot = [2, 2]
@@ -510,7 +516,7 @@ class = "flash"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [2, 1]
+slot = [4, 2]
 id = "flash-tt-sagarmartha"
 name = "Sagarmartha Time Trial"
 mode = "time_trial"
@@ -528,13 +534,13 @@ class = "flash"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [4, 2]
-id = "flash-tt-manor-top"
-name = "Manor Top Time Trial"
-mode = "time_trial"
+slot = [1, 1]
+id = "flash-sl-manor-top"
+name = "Manor Top Speed Lap"
+mode = "speed_lap"
 track = "wipeout-pure:Manor Top"
 class = "flash"
-medals = { gold = 137.74, silver = 140.65, bronze = 143.56 }
+medals = { gold = 34.44, silver = 35.16, bronze = 35.89 }
 
 [[grid.event]]
 slot = [4, 1]
@@ -589,7 +595,7 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 unlock = { open = true }
 
 [[grid.event]]
-slot = [1, 1]
+slot = [3, 1]
 id = "rapier-tt-vineta-k"
 name = "Vineta K Time Trial"
 mode = "time_trial"
@@ -607,13 +613,13 @@ class = "rapier"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [3, 1]
-id = "rapier-tt-modesto-heights"
-name = "Modesto Heights Time Trial"
-mode = "time_trial"
+slot = [4, 2]
+id = "rapier-h2h-modesto-heights"
+name = "Modesto Heights Head to Head"
+mode = "head2head"
 track = "wipeout-pure:Modesto Heights"
 class = "rapier"
-medals = { gold = 116.40, silver = 119.31, bronze = 122.22 }
+medals = { gold = 1, bronze = 2 }
 
 [[grid.event]]
 slot = [4, 1]
@@ -634,7 +640,7 @@ class = "rapier"
 medals = { gold = 135.80, silver = 138.71, bronze = 141.62 }
 
 [[grid.event]]
-slot = [4, 2]
+slot = [1, 1]
 id = "rapier-r-blue-ridge"
 name = "Blue Ridge Race"
 mode = "race"
@@ -644,12 +650,12 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
 slot = [5, 2]
-id = "rapier-tt-blue-ridge"
-name = "Blue Ridge Time Trial"
-mode = "time_trial"
+id = "rapier-sl-blue-ridge"
+name = "Blue Ridge Speed Lap"
+mode = "speed_lap"
 track = "wipeout-pure:Blue Ridge"
 class = "rapier"
-medals = { gold = 135.80, silver = 138.71, bronze = 141.62 }
+medals = { gold = 33.95, silver = 34.68, bronze = 35.41 }
 
 [[grid.event]]
 slot = [2, 3]
@@ -686,7 +692,7 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 unlock = { open = true }
 
 [[grid.event]]
-slot = [2, 1]
+slot = [3, 1]
 id = "rapier-tt-sinucit"
 name = "Sinucit Time Trial"
 mode = "time_trial"
@@ -704,13 +710,13 @@ class = "rapier"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [3, 1]
-id = "rapier-tt-citta-nuova"
-name = "Citta Nuova Time Trial"
-mode = "time_trial"
+slot = [4, 2]
+id = "rapier-h2h-citta-nuova"
+name = "Citta Nuova Head to Head"
+mode = "head2head"
 track = "wipeout-pure:Citta Nuova"
 class = "rapier"
-medals = { gold = 159.08, silver = 161.99, bronze = 164.90 }
+medals = { gold = 1, bronze = 2 }
 
 [[grid.event]]
 slot = [3, 2]
@@ -722,7 +728,7 @@ class = "rapier"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [4, 2]
+slot = [2, 1]
 id = "rapier-tt-sebenco-climb"
 name = "Sebenco Climb Time Trial"
 mode = "time_trial"
@@ -741,12 +747,12 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
 slot = [4, 3]
-id = "rapier-tt-sol-2"
-name = "Sol 2 Time Trial"
-mode = "time_trial"
+id = "rapier-sl-sol-2"
+name = "Sol 2 Speed Lap"
+mode = "speed_lap"
 track = "wipeout-pure:Sol 2"
 class = "rapier"
-medals = { gold = 111.55, silver = 114.46, bronze = 117.37 }
+medals = { gold = 27.89, silver = 28.62, bronze = 29.34 }
 
 [[grid.event]]
 slot = [5, 0]
@@ -774,7 +780,7 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 unlock = { open = true }
 
 [[grid.event]]
-slot = [1, 1]
+slot = [2, 1]
 id = "rapier-tt-karbonis"
 name = "Karbonis Time Trial"
 mode = "time_trial"
@@ -792,13 +798,13 @@ class = "rapier"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [2, 1]
-id = "rapier-tt-sagarmartha"
-name = "Sagarmartha Time Trial"
-mode = "time_trial"
+slot = [4, 2]
+id = "rapier-h2h-sagarmartha"
+name = "Sagarmartha Head to Head"
+mode = "head2head"
 track = "wipeout-pure:Sagarmartha"
 class = "rapier"
-medals = { gold = 108.64, silver = 111.55, bronze = 114.46 }
+medals = { gold = 1, bronze = 2 }
 
 [[grid.event]]
 slot = [3, 1]
@@ -810,7 +816,7 @@ class = "rapier"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [4, 2]
+slot = [1, 1]
 id = "rapier-tt-manor-top"
 name = "Manor Top Time Trial"
 mode = "time_trial"
@@ -829,12 +835,12 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
 slot = [5, 2]
-id = "rapier-tt-mandrashee"
-name = "Mandrashee Time Trial"
-mode = "time_trial"
+id = "rapier-sl-mandrashee"
+name = "Mandrashee Speed Lap"
+mode = "speed_lap"
 track = "wipeout-pure:Mandrashee"
 class = "rapier"
-medals = { gold = 97.00, silver = 99.91, bronze = 102.82 }
+medals = { gold = 24.25, silver = 24.98, bronze = 25.71 }
 
 [[grid.event]]
 slot = [5, 1]
@@ -871,13 +877,13 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 unlock = { open = true }
 
 [[grid.event]]
-slot = [1, 1]
-id = "phantom-tt-vineta-k"
-name = "Vineta K Time Trial"
-mode = "time_trial"
+slot = [3, 1]
+id = "phantom-sl-vineta-k"
+name = "Vineta K Speed Lap"
+mode = "speed_lap"
 track = "wipeout-pure:Vineta K"
 class = "phantom"
-medals = { gold = 118.34, silver = 121.25, bronze = 124.16 }
+medals = { gold = 23.67, silver = 24.25, bronze = 24.83 }
 
 [[grid.event]]
 slot = [2, 2]
@@ -889,7 +895,7 @@ class = "phantom"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [3, 1]
+slot = [4, 2]
 id = "phantom-tt-modesto-heights"
 name = "Modesto Heights Time Trial"
 mode = "time_trial"
@@ -908,15 +914,15 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
 slot = [3, 2]
-id = "phantom-tt-chenghou-project"
-name = "Chenghou Project Time Trial"
-mode = "time_trial"
+id = "phantom-h2h-chenghou-project"
+name = "Chenghou Project Head to Head"
+mode = "head2head"
 track = "wipeout-pure:Chenghou Project"
 class = "phantom"
-medals = { gold = 158.11, silver = 161.02, bronze = 163.93 }
+medals = { gold = 1, bronze = 2 }
 
 [[grid.event]]
-slot = [4, 2]
+slot = [1, 1]
 id = "phantom-r-blue-ridge"
 name = "Blue Ridge Race"
 mode = "race"
@@ -968,13 +974,13 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 unlock = { open = true }
 
 [[grid.event]]
-slot = [2, 1]
-id = "phantom-tt-sinucit"
-name = "Sinucit Time Trial"
-mode = "time_trial"
+slot = [3, 1]
+id = "phantom-sl-sinucit"
+name = "Sinucit Speed Lap"
+mode = "speed_lap"
 track = "wipeout-pure:Sinucit"
 class = "phantom"
-medals = { gold = 190.12, silver = 193.03, bronze = 195.94 }
+medals = { gold = 38.02, silver = 38.61, bronze = 39.19 }
 
 [[grid.event]]
 slot = [2, 2]
@@ -986,7 +992,7 @@ class = "phantom"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [3, 1]
+slot = [4, 2]
 id = "phantom-tt-citta-nuova"
 name = "Citta Nuova Time Trial"
 mode = "time_trial"
@@ -1004,13 +1010,13 @@ class = "phantom"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [4, 2]
-id = "phantom-tt-sebenco-climb"
-name = "Sebenco Climb Time Trial"
-mode = "time_trial"
+slot = [2, 1]
+id = "phantom-h2h-sebenco-climb"
+name = "Sebenco Climb Head to Head"
+mode = "head2head"
 track = "wipeout-pure:Sebenco Climb"
 class = "phantom"
-medals = { gold = 153.26, silver = 156.17, bronze = 159.08 }
+medals = { gold = 1, bronze = 2 }
 
 [[grid.event]]
 slot = [4, 1]
@@ -1056,13 +1062,13 @@ medals = { gold = 1, silver = 2, bronze = 3 }
 unlock = { open = true }
 
 [[grid.event]]
-slot = [1, 1]
-id = "phantom-tt-karbonis"
-name = "Karbonis Time Trial"
-mode = "time_trial"
+slot = [2, 1]
+id = "phantom-sl-karbonis"
+name = "Karbonis Speed Lap"
+mode = "speed_lap"
 track = "wipeout-pure:Karbonis"
 class = "phantom"
-medals = { gold = 117.37, silver = 120.28, bronze = 123.19 }
+medals = { gold = 23.47, silver = 24.06, bronze = 24.64 }
 
 [[grid.event]]
 slot = [2, 2]
@@ -1074,7 +1080,7 @@ class = "phantom"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [2, 1]
+slot = [4, 2]
 id = "phantom-tt-sagarmartha"
 name = "Sagarmartha Time Trial"
 mode = "time_trial"
@@ -1092,13 +1098,13 @@ class = "phantom"
 medals = { gold = 1, silver = 2, bronze = 3 }
 
 [[grid.event]]
-slot = [4, 2]
-id = "phantom-tt-manor-top"
-name = "Manor Top Time Trial"
-mode = "time_trial"
+slot = [1, 1]
+id = "phantom-h2h-manor-top"
+name = "Manor Top Head to Head"
+mode = "head2head"
 track = "wipeout-pure:Manor Top"
 class = "phantom"
-medals = { gold = 143.56, silver = 146.47, bronze = 149.38 }
+medals = { gold = 1, bronze = 2 }
 
 [[grid.event]]
 slot = [4, 1]
@@ -1135,3 +1141,4 @@ mode = "tournament"
 tracks = ["wipeout-pure:Vineta K", "wipeout-pure:Modesto Heights", "wipeout-pure:Chenghou Project", "wipeout-pure:Blue Ridge", "wipeout-pure:Sinucit", "wipeout-pure:Citta Nuova", "wipeout-pure:Sebenco Climb", "wipeout-pure:Sol 2"]
 class = "phantom"
 medals = { gold = 1, silver = 2, bronze = 3 }
+
